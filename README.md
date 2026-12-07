@@ -8,3 +8,4 @@
 ## 6. Shopping cart console demo
 ## 7. If statements
 ## 8. Random generator
+## 9. Math equations and some tasks to solve
