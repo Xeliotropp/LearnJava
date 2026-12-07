@@ -9,17 +9,17 @@ arg$: (optional) a number followed by a dollar sign which indicates which of the
 ---
 
 flags: (optional)
-    + = outputs a plus
-    , = comman grouping separator
-    ( = negative numbers are enclosed in ()
-    space = displays a minus if negative, space if positive
+-   `+` = outputs a plus
+-   `,` = comman grouping separator
+-   `(` = negative numbers are enclosed in ()
+-   ` (space)` = displays a minus if negative, space if positive
 
 ---
 
 width
-    0 = zero padding
-    number = right justfied padding
-    negative number = left justfied padding
+-   0 = zero padding
+-   number = right justfied padding
+-   negative number = left justfied padding
 
 ---
 
@@ -28,11 +28,11 @@ width
 ---
 
 conversion: (required) it specifies the data type of the argument
-    %s - string
-    %d - integer
-    %c - character
-    %f - double
-    %b - boolean
+-   `%s` - string
+-   `%d` - integer
+-   `%c` - character
+-   `%f` - double
+-   `%b` - boolean
       
       
 *NOTE: When using printf() it won't add a new line, you should do it yourself by using \n at the end of a sentence.*
