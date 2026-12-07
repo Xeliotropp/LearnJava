@@ -1,4 +1,4 @@
-#printf() - formatted printing
+# printf() - formatted printing
 
 `System.out.printf(%[arg$][flags][width][.precision]conversion);`
 
