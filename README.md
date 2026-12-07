@@ -7,3 +7,4 @@
 ## 5. Main aritmecal operations in Java
 ## 6. Shopping cart console demo
 ## 7. If statements
+## 8. Random generator
