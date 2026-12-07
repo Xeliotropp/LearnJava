@@ -26,6 +26,8 @@ public class Main {
     int id2 = 12;
     int id3 = 123;
     int id4 = 1234;
-    System.out.printf("%04d\n%04d\n%04d\n%04d", id1, id2, id3, id4);
+    System.out.printf("%04d\n%04d\n%04d\n%04d\n", id1, id2, id3, id4);
+    System.out.printf("%4d\n%4d\n%4d\n%4d\n", id1, id2, id3, id4);
+    System.out.printf("%-4d\n%-4d\n%-4d\n%-4d\n", id1, id2, id3, id4);
   }
 }
