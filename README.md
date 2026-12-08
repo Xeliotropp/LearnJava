@@ -11,3 +11,4 @@
 ## [09. Math equations and some tasks to solve](./Lesson09/Main.java)
 ## [10. Formated printing](./Lesson10/Main.java)
 ## [11. Compound interest calculator](./Lesson11/Main.java)
+## [12. Nested if statements](./Lesson12/Main.java)
