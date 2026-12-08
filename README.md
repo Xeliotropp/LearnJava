@@ -10,3 +10,4 @@
 ## [08. Random generator](./Lesson08/Main.java)
 ## [09. Math equations and some tasks to solve](./Lesson09/Main.java)
 ## [10. Formated printing](./Lesson10/Main.java)
+## [11. Compound interest calculator](./Lesson11/Main.java)
