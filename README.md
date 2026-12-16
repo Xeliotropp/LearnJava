@@ -13,3 +13,4 @@
 ## [11. Compound interest calculator](./Lesson11/Main.java)
 ## [12. Nested if statements](./Lesson12/Main.java)
 ## [13. String operations](./Lesson13/Main.java)
+## [14. Substrings](./Lesson14/Main.java)
