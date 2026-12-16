@@ -12,3 +12,4 @@
 ## [10. Formated printing](./Lesson10/Main.java)
 ## [11. Compound interest calculator](./Lesson11/Main.java)
 ## [12. Nested if statements](./Lesson12/Main.java)
+## [13. String operations](./Lesson13/Main.java)
